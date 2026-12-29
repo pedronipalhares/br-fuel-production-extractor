@@ -10,7 +10,7 @@ Compare fuel output by product and period. Use inventories and trade flows to re
 
 **Source** — `www.gov.br`
 
-1. [br_fuel_production](extractors/br_fuel_production.py) → `BR_BIOFUEL_PRODUCTION.csv`, `FUE.csv`.
+1. [br_fuel_production](extractors/br_fuel_production.py) → `BR_BIOFUEL_PRODUCTION.csv`.
 
 **Implementation guide** — [`download_and_extract_zip()`](extractors/br_fuel_production.py#L66) · [`process_production_data()`](extractors/br_fuel_production.py#L92) · [`run()`](extractors/br_fuel_production.py#L115)
 
@@ -47,7 +47,6 @@ Look under `datasets/`. The runner checks for populated files and reports how ma
 | File or pattern | Fields and units |
 | --- | --- |
 | `BR_BIOFUEL_PRODUCTION.csv` | `Date`, `Total_Volume` |
-| `FUE.csv` | Source-dependent fields. Inspect the output header. |
 
 ## Inspect a result
 
