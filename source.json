@@ -1,0 +1,23 @@
+{
+  "name": "Brazil · Fuel production",
+  "hosts": [
+    "www.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_fuel_production",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_BIOFUEL_PRODUCTION.csv",
+          "FUE.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
